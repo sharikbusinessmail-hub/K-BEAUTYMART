@@ -4,6 +4,7 @@ import { StoreProvider } from "./components/store";
 import { AuthProvider } from "./components/auth";
 import { Toaster } from "sonner";
 import WhatsAppButton from "./components/WhatsAppButton";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
@@ -12,6 +13,7 @@ export default function App() {
         <Toaster position="bottom-center" richColors />
         <RouterProvider router={router} />
         <WhatsAppButton />
+        <Analytics />
       </StoreProvider>
     </AuthProvider>
   );
